@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "minecraft:elytra_wing_dyed"
+        "recipes": "minecraft:elytra_wing_dyed"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

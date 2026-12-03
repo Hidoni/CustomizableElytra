@@ -11,7 +11,7 @@ neoForge {
 }
 
 dependencies {
-    compileOnly group:'org.spongepowered', name:'mixin', version:'0.8.5'
+    compileOnly group:'org.spongepowered', name:'mixin', version:'0.8.7'
     compileOnly group: 'io.github.llamalad7', name: 'mixinextras-common', version: mixinextras_version
     annotationProcessor group: 'io.github.llamalad7', name: 'mixinextras-common', version: mixinextras_version
 }

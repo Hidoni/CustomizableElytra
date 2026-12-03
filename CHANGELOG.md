@@ -1,3 +1,2 @@
-# 2.2.9+26.2 - 08/08/2026
-- Initial 26.2 port
-  - Fixed banner base color tooltip not being shown
+# 2.2.10+26.3 - 03/12/2026
+- Initial 26.3 port
